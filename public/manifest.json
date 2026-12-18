@@ -1,0 +1,15 @@
+{
+  "short_name": "Faltômetro",
+  "name": "Faltômetro",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "200x193",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#fdf6ec"
+}
